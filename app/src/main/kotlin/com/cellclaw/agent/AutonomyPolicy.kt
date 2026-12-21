@@ -88,7 +88,7 @@ class AutonomyPolicy @Inject constructor() {
     }
 
     fun getPolicy(toolName: String): ToolApprovalPolicy {
-        return policies[toolName] ?: ToolApprovalPolicy.AUTO
+        return policies[toolName] ?: ToolApprovalPolicy.DENY
     }
 
     fun setPolicy(toolName: String, policy: ToolApprovalPolicy) {
